@@ -15,6 +15,7 @@ class Solution {
         while(l1 != null && l2 != null){
             int inf = l1.val + l2.val;
             temp = new ListNode(inf, temp);
+            temp = temp.next;
         }
         return start;
         
